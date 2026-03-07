@@ -15,7 +15,7 @@ lerna-debug.log*
 
 # Env files (keep .env.example)
 .env
-.env.*
+
 
 # Build / Output
 dist/
